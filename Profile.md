@@ -2,4 +2,4 @@
 
 - Warin Saipanya
 - Aek
-- ![My Profile](./imgs/imgs/IMG_2333.jpeg)
+- ![My Profile](imgs/imgs/IMG_2333.jpeg)
