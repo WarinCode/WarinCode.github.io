@@ -1,5 +1,11 @@
 # Profile
 
-- Warin Saipanya
-- Aek
-- ![My Profile](imgs/IMG_2333.jpeg)
+## โปรไฟล์ของฉัน
+
+- ชื่อ: วรินทร์ สายปัญญา
+- ชื่อเล่น: เอก
+- อายุ: 22 ปี
+
+## รูปภาพ
+
+![Warin](imgs/warin.jpeg)
