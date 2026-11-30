@@ -9,4 +9,4 @@ _สร้างหน้าโปรไฟล์ของตัวเองโ�
 ### 2. Int'l Computer Security Day
 _อธิบายคำศัพท์ที่เลือกจาก CompTIA 1 คำ_
 
-ลิงก์ส่งงาน: [Open Authorization (OAuth)](https://warincode.github.io/OpenAuthorization)
+ลิงก์ส่งงาน: [Open Authorization (OAuth)](https://warincode.github.io/Open-Authorization)
