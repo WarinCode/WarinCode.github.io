@@ -19,7 +19,7 @@ _เข้ารหัสข้อความในการ์ดอวยพ�
 - วันที่ส่ง: 13/12/2026
 - ลิงก์: [Merry Christmas Card](https://warincode.github.io/Steg)
 
-## งานเพิ่มเติมอื่น ๆ ใน Class เรียน
+## งานอื่น ๆ ใน Class เรียน
 ### Hour of Code
 _ให้ AI ช่วยเขียนโค้ดการเข้ารหัสและถอดรหัสแบบ Symmetric และ Asymmetric_
 
