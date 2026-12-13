@@ -1,0 +1,3 @@
+# package ที่โปรเจคนี้ต้องใช้
+# ติดตั้งด้วย: python -m pip install -r requirements.txt
+cryptography>=44
