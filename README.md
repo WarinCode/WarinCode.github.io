@@ -22,6 +22,12 @@ _เข้ารหัสข้อความในการ์ดอวยพ�
 - วันที่ส่ง: 13/12/2026
 - ลิงก์: [Merry Christmas Card](https://warincode.github.io/Steg)
 
+### 4. Security Controls
+_อธิบายเรื่อง Security Control ในชีวิตประจำวันมา 2 เรื่อง_
+
+- วันที่ส่ง: -
+- ลิงก์: [CCTV](https://warincode.github.io/security-controls/CCTV), [MFA](https://warincode.github.io/security-controls/MFA)
+
 ## งานอื่น ๆ ใน Class เรียน
 ### Hour of Code
 _ให้ AI ช่วยเขียนโค้ดการเข้ารหัสและถอดรหัสแบบ Symmetric และ Asymmetric_
