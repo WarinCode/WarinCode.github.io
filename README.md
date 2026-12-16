@@ -1,8 +1,5 @@
 # warincode.github.io
 
-![GitHub Profile Views](https://gitviews.com/user/WarinCode.svg?label-color=blue&style=flat)
-![GitHub Repo Views](https://gitviews.com/repo/WarinCode/WarinCode.github.io.svg?label-color=yellow&style=flat)
-
 ## ส่งการบ้าน
 ### 1. GitHub Page
 _สร้างหน้าโปรไฟล์ของตัวเองโดยเขียนไฟล์ Markdown สำหรับเนื้อหาและใช้ Github Page ในการ Deploy เว็บไซต์_
