@@ -1,18 +1,6 @@
 # Security Controls in Daily Life
-## CCTV (Closed-Circuit Television)
 
-## รูปภาพสมาชิกในกลุ่ม
-![Group](../imgs/temp.jpg)
-
-_ยังไม่ใช่รูปจริง_
-
-## รายชื่อสมาชิกในกลุ่ม
-1. [Pannawat Ningcharoen 6630250231](https://pannawat1233.github.io)
-2. [Phantat Suwanwatthana 6630250281](https://phantats.github.io)
-3. [Warin Saipanya 6630250435](https://warincode.github.io)
-4. [Punnaphop Meerit 6630250591](https://thirdbot.github.io)
-
-## CCTV (กล้องวงจรปิด)
+## 1. CCTV (กล้องวงจรปิด)
 **CCTV (Closed-Circuit Television)** คือระบบกล้องที่บันทึกภาพและวิดีโอในพื้นที่ แล้วส่งสัญญาณไปยังจอมอนิเตอร์หรือเครื่องบันทึก (DVR/NVR) ภายในวงจรปิด ไม่ได้เผยแพร่สู่สาธารณะ ใช้เฝ้าระวังพื้นที่และเก็บภาพไว้เป็นหลักฐานเมื่อเกิดเหตุ
 
 ### สถานที่พบเห็น
@@ -30,3 +18,5 @@ _ยังไม่ใช่รูปจริง_
 **Detective**
 
 เหตุผล: กล้องหยุดผู้บุกรุกหรือขโมยด้วยตัวเองไม่ได้ แต่ทำหน้าที่ **ตรวจจับและบันทึก (Detect)** ให้เจ้าหน้าที่เห็นความผิดปกติขณะเกิดเหตุ และใช้ภาพย้อนหลังตรวจสอบเหตุการณ์และระบุตัวผู้กระทำผิดได้
+
+[กลับ](https://warincode.github.io/security-controls)

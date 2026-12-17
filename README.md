@@ -1,5 +1,11 @@
 # warincode.github.io
 
+![Github](https://img.shields.io/badge/Github-WarinCode-blue?logo=github&logoColor=white&labelColor=black)&nbsp;
+![Gitlab](https://img.shields.io/badge/Gitlab-WarinCode-yellow?style=flat&logo=gitlab&logoColor=orange&color=red)&nbsp;
+![Github Page](https://img.shields.io/badge/Github_Page-warincode.github.io-blue?style=flat&logo=github&logoColor=white&color=green&labelColor=black)&nbsp;
+![Static Badge](https://img.shields.io/badge/Next.js-nextjs--portfolio.dev-purple?logo=next.js&labelColor=black)
+
+
 ## ส่งการบ้าน
 ### 1. GitHub Page
 _สร้างหน้าโปรไฟล์ของตัวเองโดยเขียนไฟล์ Markdown สำหรับเนื้อหาและใช้ Github Page ในการ Deploy เว็บไซต์_
@@ -23,7 +29,7 @@ _เข้ารหัสข้อความในการ์ดอวยพ�
 _อธิบายเรื่อง Security Control ในชีวิตประจำวันมา 2 เรื่อง_
 
 - วันที่ส่ง: -
-- ลิงก์: [CCTV](https://warincode.github.io/security-controls/CCTV), [MFA](https://warincode.github.io/security-controls/MFA)
+- ลิงก์: [Security Controls](https://warincode.github.io/security-controls)
 
 ## งานอื่น ๆ ใน Class เรียน
 ### Hour of Code
