@@ -3,7 +3,7 @@
 ![Github](https://img.shields.io/badge/Github-WarinCode-blue?logo=github&logoColor=white&labelColor=black)&nbsp;
 ![Gitlab](https://img.shields.io/badge/Gitlab-WarinCode-yellow?style=flat&logo=gitlab&logoColor=orange&color=red)&nbsp;
 ![Github Page](https://img.shields.io/badge/Github_Page-warincode.github.io-blue?style=flat&logo=github&logoColor=white&color=green&labelColor=black)&nbsp;
-![Static Badge](https://img.shields.io/badge/Next.js-nextjs--portfolio.dev-purple?logo=next.js&labelColor=black)
+![Static Badge](https://img.shields.io/badge/Portfolio-nextjs--portfolio.dev-purple?logo=next.js&labelColor=black)
 
 
 ## ส่งการบ้าน
