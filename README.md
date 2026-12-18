@@ -31,6 +31,8 @@ _อธิบายเรื่อง Security Control ในชีวิตป�
 - วันที่ส่ง: -
 - ลิงก์: [Security Controls](https://warincode.github.io/security-controls)
 
+---
+
 ## งานอื่น ๆ ใน Class เรียน
 ### Hour of Code
 _ให้ AI ช่วยเขียนโค้ดการเข้ารหัสและถอดรหัสแบบ Symmetric และ Asymmetric_
