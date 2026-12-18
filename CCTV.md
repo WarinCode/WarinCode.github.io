@@ -19,4 +19,13 @@
 
 เหตุผล: กล้องหยุดผู้บุกรุกหรือขโมยด้วยตัวเองไม่ได้ แต่ทำหน้าที่ **ตรวจจับและบันทึก (Detect)** ให้เจ้าหน้าที่เห็นความผิดปกติขณะเกิดเหตุ และใช้ภาพย้อนหลังตรวจสอบเหตุการณ์และระบุตัวผู้กระทำผิดได้
 
-[กลับ](https://warincode.github.io/security-controls)
+## รูปภาพสมาชิกในกลุ่ม
+![Group](imgs/group.jpg)
+
+## รายชื่อสมาชิกในกลุ่ม
+1. [นายปัณณวัฒน์ นิ่งเจริญ 6630250231](https://pannawat1233.github.io/Security-Controls)
+2. [นายพันธุ์ธัช สุวรรณวัฒนะ 6630250281](https://phantats.github.io/Security-Controls)
+3. [นายวรินทร์ สายปัญญา 6630250435](https://warincode.github.io/Security-Controls)
+4. [นายปุณณภพ มีฤทธิ์ 6630250591](https://thirdbot.github.io/Security-Controls)
+
+[กลับ](https://warincode.github.io/Security-Controls)

@@ -5,7 +5,6 @@
 ![Github Page](https://img.shields.io/badge/Github_Page-warincode.github.io-blue?style=flat&logo=github&logoColor=white&color=green&labelColor=black)&nbsp;
 ![Static Badge](https://img.shields.io/badge/Portfolio-nextjs--portfolio.dev-purple?logo=next.js&labelColor=black)
 
-
 ## ส่งการบ้าน
 ### 1. GitHub Page
 _สร้างหน้าโปรไฟล์ของตัวเองโดยเขียนไฟล์ Markdown สำหรับเนื้อหาและใช้ Github Page ในการ Deploy เว็บไซต์_
@@ -28,8 +27,8 @@ _เข้ารหัสข้อความในการ์ดอวยพ�
 ### 4. Security Controls
 _อธิบายเรื่อง Security Control ในชีวิตประจำวันมา 2 เรื่อง_
 
-- วันที่ส่ง: -
-- ลิงก์: [Security Controls](https://warincode.github.io/security-controls)
+- วันที่ส่ง: 18/12/2026
+- ลิงก์: [Security Controls](https://warincode.github.io/Security-Controls)
 
 ---
 
