@@ -6,7 +6,6 @@
 ![Github Page](https://img.shields.io/badge/Github_Page-warincode.github.io-blue?style=flat&logo=github&logoColor=white&color=green&labelColor=black)&nbsp;
 ![Portfolio](https://img.shields.io/badge/Portfolio-nextjs--portfolio.dev-purple?logo=next.js&labelColor=black)
 
-
 ## ส่งการบ้าน
 ### 1. GitHub Page
 _สร้างหน้าโปรไฟล์ของตัวเองโดยเขียนไฟล์ Markdown สำหรับเนื้อหาและใช้ Github Page ในการ Deploy เว็บไซต์_
@@ -31,6 +30,12 @@ _อธิบายเรื่อง Security Control ในชีวิตป�
 
 - วันที่ส่ง: 18/12/2026
 - ลิงก์: [Security Controls](https://warincode.github.io/Security-Controls)
+
+### 5. Integrity Checking in Linux
+_สร้างและแก้ไขไฟล์แล้วใช้คำสั่ง `sha512sum` ในการเช็คค่า hash_
+
+- วันที่ส่ง: 19/12/2026
+- ลิงก์: [Integrity Checking](https://warincode.github.io/Integrity-Checking)
 
 ---
 
