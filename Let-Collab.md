@@ -5,13 +5,13 @@
 
 ## ssh มาจากต่างแอป/ระบบ
 
-### 1. [A](https:google.com) ssh จาก **`PuTTY`**
+### 1. [A](https://google.com) ssh จาก **`PuTTY`**
 ![ssh1](imgs/let-collab/ssh1.png)
 
-### 2. [B](https:google.com) ssh จาก **`Git Bash`**
+### 2. [B](https://google.com) ssh จาก **`Git Bash`**
 ![ssh2](imgs/let-collab/ssh2.png)
 
-### 3. [C](https:google.com) ssh จาก **`Windows Terminal (Windows PowerShell)`** 
+### 3. [C](https://google.com) ssh จาก **`Windows Terminal (Windows PowerShell)`** 
 ![ssh3](imgs/let-collab/ssh3.png)
 
 ### 4. [warin](https://warincode.github.io) ssh จาก **`Docker (รันใน Container ด้วย Image ubuntu:27.04)`** 
