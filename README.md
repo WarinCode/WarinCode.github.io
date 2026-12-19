@@ -29,7 +29,7 @@ _เข้ารหัสข้อความในการ์ดอวยพ�
 _อธิบายเรื่อง Security Control ในชีวิตประจำวันมา 2 เรื่อง_
 
 - วันที่ส่ง: 18/12/2026
-- ลิงก์: [Security Controls](https://warincode.github.io/Security-Controls)
+- ลิงก์: [CCTV](https://warincode.github.io/CCTV), [MFA](https://warincode.github.io/MFA)
 
 ### 5. Integrity Checking in Linux
 _สร้างและแก้ไขไฟล์แล้วใช้คำสั่ง `sha512sum` ในการเช็คค่า hash_

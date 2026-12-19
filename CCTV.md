@@ -1,6 +1,6 @@
 # Security Controls in Daily Life
 
-## 1. CCTV (กล้องวงจรปิด)
+## CCTV (กล้องวงจรปิด)
 **CCTV (Closed-Circuit Television)** คือระบบกล้องที่บันทึกภาพและวิดีโอในพื้นที่ แล้วส่งสัญญาณไปยังจอมอนิเตอร์หรือเครื่องบันทึก (DVR/NVR) ภายในวงจรปิด ไม่ได้เผยแพร่สู่สาธารณะ ใช้เฝ้าระวังพื้นที่และเก็บภาพไว้เป็นหลักฐานเมื่อเกิดเหตุ
 
 ### สถานที่พบเห็น
@@ -23,9 +23,7 @@
 ![Group](imgs/group.jpg)
 
 ## รายชื่อสมาชิกในกลุ่ม
-1. [นายปัณณวัฒน์ นิ่งเจริญ 6630250231](https://pannawat1233.github.io/Security-Controls)
-2. [นายพันธุ์ธัช สุวรรณวัฒนะ 6630250281](https://phantats.github.io/Security-Controls)
-3. [นายวรินทร์ สายปัญญา 6630250435](https://warincode.github.io/Security-Controls)
-4. [นายปุณณภพ มีฤทธิ์ 6630250591](https://thirdbot.github.io/Security-Controls)
-
-[กลับ](https://warincode.github.io/Security-Controls)
+1. นายปัณณวัฒน์ นิ่งเจริญ 6630250231 [CCTV](https://pannawat1233.github.io/CCTV), [MFA](https://pannawat1233.github.io/MFA)
+2. นายพันธุ์ธัช สุวรรณวัฒนะ 6630250281 [CCTV](https://phantats.github.io/CCTV), [MFA](https://phantats.github.io/MFA)
+3. นายวรินทร์ สายปัญญา 6630250435 [CCTV](https://warincode.github.io/CCTV), [MFA](https://warincode.github.io/MFA)
+4. นายปุณณภพ มีฤทธิ์ 6630250591 [CCTV](https://thirdbot.github.io/CCTV), [MFA](https://thirdbot.github.io/MFA)

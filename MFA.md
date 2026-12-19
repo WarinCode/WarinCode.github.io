@@ -1,6 +1,6 @@
 # Security Controls in Daily Life
 
-## 2. MFA (การยืนยันตัวตนแบบหลายปัจจัย)
+## MFA (การยืนยันตัวตนแบบหลายปัจจัย)
 **MFA (Multi-Factor Authentication)** คือการยืนยันตัวตนตั้งแต่ 2 ปัจจัยขึ้นไปก่อนเข้าใช้งานระบบ โดยแต่ละปัจจัยต้องมาจากคนละกลุ่ม ได้แก่ สิ่งที่รู้ (Something you know) เช่น รหัสผ่านหรือ PIN, สิ่งที่มี (Something you have) เช่น โทรศัพท์ที่รับรหัส OTP หรือแอป Authenticator และสิ่งที่เป็น (Something you are) เช่น ลายนิ้วมือหรือใบหน้า ตัวอย่างที่เห็นบ่อยคือการใส่รหัสผ่านแล้วต้องกรอก OTP ที่ส่งมาทางโทรศัพท์อีกครั้ง
 
 ### สถานที่พบเห็น
@@ -23,9 +23,7 @@
 ![Group](imgs/group.jpg)
 
 ## รายชื่อสมาชิกในกลุ่ม
-1. [นายปัณณวัฒน์ นิ่งเจริญ 6630250231](https://pannawat1233.github.io/Security-Controls)
-2. [นายพันธุ์ธัช สุวรรณวัฒนะ 6630250281](https://phantats.github.io/Security-Controls)
-3. [นายวรินทร์ สายปัญญา 6630250435](https://warincode.github.io/Security-Controls)
-4. [นายปุณณภพ มีฤทธิ์ 6630250591](https://thirdbot.github.io/Security-Controls)
-
-[กลับ](https://warincode.github.io/Security-Controls)
+1. นายปัณณวัฒน์ นิ่งเจริญ 6630250231 [CCTV](https://pannawat1233.github.io/CCTV), [MFA](https://pannawat1233.github.io/MFA)
+2. นายพันธุ์ธัช สุวรรณวัฒนะ 6630250281 [CCTV](https://phantats.github.io/CCTV), [MFA](https://phantats.github.io/MFA)
+3. นายวรินทร์ สายปัญญา 6630250435 [CCTV](https://warincode.github.io/CCTV), [MFA](https://warincode.github.io/MFA)
+4. นายปุณณภพ มีฤทธิ์ 6630250591 [CCTV](https://thirdbot.github.io/CCTV), [MFA](https://thirdbot.github.io/MFA)
