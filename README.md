@@ -37,6 +37,12 @@ _สร้างและแก้ไขไฟล์แล้วใช้คำ�
 - วันที่ส่ง: 19/12/2026
 - ลิงก์: [Integrity Checking](https://warincode.github.io/Integrity-Checking)
 
+### 6. Let's Collab
+_สมาชิกในกลุ่ม `ssh` เข้ามาอยู่รวมกันใน VM_
+
+- วันที่ส่ง: -
+- ลิงก์: [SSH](https://warincode.github.io/Let-Collab)
+
 ---
 
 ## งานอื่น ๆ ใน Class เรียน
