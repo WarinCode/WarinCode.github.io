@@ -41,7 +41,7 @@ _สร้างและแก้ไขไฟล์แล้วใช้คำ�
 _สมาชิกในกลุ่ม `ssh` เข้ามาอยู่รวมกันใน VM_
 
 - วันที่ส่ง: -
-- ลิงก์: [SSH](https://warincode.github.io/Let-Collab)
+- ลิงก์: [SSH](https://warincode.github.io/Lets-Collab)
 
 ---
 
