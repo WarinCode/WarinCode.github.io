@@ -2,20 +2,20 @@
 
 ## ssh มาอยู่ร่วมกัน
 ![Who](imgs/lets-collab/who.png)
-*VM ที่ใช้งานเป็นระบบปฏิบัติการ **`Ubuntu-24_04-lts`** โดยใช้บริการจาก Microsoft Azure*
+*VM ที่ใช้งานเป็นระบบปฏิบัติการ **`Ubuntu 24.04 LTS`** โดยใช้บริการจากทาง Microsoft Azure*
 
 ## ssh มาจากต่างแอป/ระบบ
 
-### 1. [A](https://google.com) ssh จาก **`Google Cloud Console`**
+### 1. [warin](https://warincode.github.io) ssh จาก **`Google Cloud Console`**
 ![ssh1](imgs/lets-collab/ssh1.png)
 
-### 2. [B](https://google.com) ssh จาก **`Git Bash`**
+### 2. [phantat](https://phantats.github.io) ssh จาก **`Git Bash`**
 ![ssh2](imgs/lets-collab/ssh2.png)
 
-### 3. [C](https://google.com) ssh จาก **`Windows Terminal (Windows PowerShell)`** 
+### 3. [punnaphop](https://thirdbot.github.io) ssh จาก **`Windows Terminal (Windows PowerShell)`** 
 ![ssh3](imgs/lets-collab/ssh3.png)
 
-### 4. [warin](https://warincode.github.io) ssh จาก **`Docker (รันใน Container ด้วย Image debian:trixie)`** 
+### 4. [pannawat](https://pannawat1233.github.io) ssh จาก **`Docker (รันใน Container ด้วย Image debian:trixie)`** 
 ![ssh4](imgs/lets-collab/ssh4.png)
 
 ## user ที่สร้างขึ้นมาเอง
