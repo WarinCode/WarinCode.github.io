@@ -22,7 +22,7 @@
 ![Create User](imgs/lets-collab/create-user.png)
 
 ## รายชื่อสมาชิกในกลุ่ม
-1. [Pannawat Ningcharoen 6630250231](https://pannawat1233.github.io)
-2. [Phantat Suwanwatthana 6630250281](https://phantats.github.io)
-3. [Warin Saipanya 6630250435](https://warincode.github.io)
-4. [Punnaphop Meerit 6630250591](https://thirdbot.github.io)
+1. [Pannawat Ningcharoen 6630250231](https://pannawat1233.github.io/Lets-Collab)
+2. [Phantat Suwanwatthana 6630250281](https://phantats.github.io/Lets-Collab)
+3. [Warin Saipanya 6630250435](https://warincode.github.io/Lets-Collab)
+4. [Punnaphop Meerit 6630250591](https://thirdbot.github.io/Lets-Collab)
