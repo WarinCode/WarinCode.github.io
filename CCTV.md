@@ -22,8 +22,11 @@
 ## รูปภาพสมาชิกในกลุ่ม
 ![Group](imgs/group.jpg)
 
-## รายชื่อสมาชิกในกลุ่ม
-1. นายปัณณวัฒน์ นิ่งเจริญ 6630250231 [CCTV](https://pannawat1233.github.io/CCTV), [MFA](https://pannawat1233.github.io/MFA)
-2. นายพันธุ์ธัช สุวรรณวัฒนะ 6630250281 [CCTV](https://phantats.github.io/CCTV), [MFA](https://phantats.github.io/MFA)
-3. นายวรินทร์ สายปัญญา 6630250435 [CCTV](https://warincode.github.io/CCTV), [MFA](https://warincode.github.io/MFA)
-4. นายปุณณภพ มีฤทธิ์ 6630250591 [CCTV](https://thirdbot.github.io/CCTV), [MFA](https://thirdbot.github.io/MFA)
+## รายชื่อสมาชิกในกลุ่ม Chill Guy
+
+| No | Fullname | Student ID | Github Page |
+|:--:| :---     | :-------:  | :---:        |
+| 1  | Pannawat Ningcharoen | 6630250231 | [CCTV](https://pannawat1233.github.io/CCTV), [MFA](https://pannawat1233.github.io/MFA) |
+| 2  | Phantat Suwanwatthana | 6630250281 | [CCTV](https://phantats.github.io/CCTV), [MFA](https://phantats.github.io/MFA) |
+| 3  | Warin Saipanya | 6630250435 | [CCTV](https://warincode.github.io/CCTV), [MFA](https://warincode.github.io/MFA) |
+| 4  | Punnaphop Meerit | 6630250591 | [CCTV](https://thirdbot.github.io/CCTV), [MFA](https://thirdbot.github.io/MFA) |

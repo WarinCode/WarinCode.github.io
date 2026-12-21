@@ -38,7 +38,7 @@ _สร้างและแก้ไขไฟล์แล้วใช้คำ�
 - ลิงก์: [Integrity Checking](https://warincode.github.io/Integrity-Checking)
 
 ### 6. Let's Collab
-_สมาชิกในกลุ่ม `ssh` เข้ามาอยู่รวมกันใน VM_
+_สมาชิกในกลุ่มทุกคน `ssh` เข้ามาอยู่รวมกันใน VM_
 
 - วันที่ส่ง: -
 - ลิงก์: [SSH](https://warincode.github.io/Lets-Collab)

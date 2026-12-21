@@ -60,8 +60,8 @@ who
 ## รายชื่อสมาชิกในกลุ่ม Chill Guy
 
 | No | Fullname | Student ID | Github Page |
-|:-- | :---     | :-------:  | :---        |
-| 1  | Pannawat Ningcharoen | 6630250231 | [pannawat1233.github.io](https://pannawat1233.github.io/Lets-Collab) |
-| 2  | Phantat Suwanwatthana | 6630250281 | [phantats.github.io](https://phantats.github.io/Lets-Collab) |
-| 3  | Warin Saipanya | 6630250435 | [warincode.github.io](https://warincode.github.io/Lets-Collab) |
-| 4  | Punnaphop Meerit | 6630250591 | [thirdbot.github.io](https://thirdbot.github.io/Lets-Collab) |
+|:--:| :---     | :-------:  | :---:        |
+| 1  | Pannawat Ningcharoen | 6630250231 | [Let's Collab](https://pannawat1233.github.io/Lets-Collab) |
+| 2  | Phantat Suwanwatthana | 6630250281 | [Let's Collab](https://phantats.github.io/Lets-Collab) |
+| 3  | Warin Saipanya | 6630250435 | [Let's Collab](https://warincode.github.io/Lets-Collab) |
+| 4  | Punnaphop Meerit | 6630250591 | [Let's Collab](https://thirdbot.github.io/Lets-Collab) |
