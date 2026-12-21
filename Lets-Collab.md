@@ -1,6 +1,7 @@
 # Let's Collab
 
 ## infrastructure
+
 | Properties | Value  |
 | :--- | :-- |
 | Cloud Provider | **Microsoft Azure** |
@@ -14,6 +15,7 @@
 | Source Image | ubuntu-24_04-lts |
 
 ## ผู้ใช้งานในระบบ
+
 |   Username   | App / System |  IP   |
 |    :---:     |   :---:      | :---: |
 | pannawat     | **Docker Container** | `49.237.34.25` |
@@ -23,9 +25,9 @@
 | azure (root) | **Cloud Shell** | `135.171.36.90` |
 
 ## คำสั่งที่ใช้
-``` powershell
+```bash
 # สร้างผู้ใช้งานและตั้งรหัสผ่าน
-useradd -m -c <username>
+useradd -m -c "<fullname>" <username>
 passwd <username>
 
 # เชื่อมต่อเครื่อง VM ปลายทาง
@@ -56,6 +58,7 @@ who
 ![Create User](imgs/lets-collab/create-user.png)
 
 ## รายชื่อสมาชิกในกลุ่ม Chill Guy
+
 | No | Fullname | Student ID | Github Page |
 |:-- | :---     | :-------:  | :---        |
 | 1  | Pannawat Ningcharoen | 6630250231 | [pannawat1233.github.io](https://pannawat1233.github.io/Lets-Collab) |
