@@ -18,11 +18,11 @@
 
 |   Username   | App / System |  IP   |
 |    :---:     |   :---:      | :---: |
-| pannawat     | **Docker Container** | `49.237.34.25` |
+| pannawat     | **Docker** | `49.237.34.25` |
 | phantat      | **Git Bash** | `20.2.64.146` |
-| warin        | **Google Cloud Console** | `34.124.128.170` |
+| warin        | **Google Cloud (Cloud Shell)** | `34.124.128.170` |
 | punnaphop    | **Windows Terminal** | `20.2.65.217` |
-| azure (root) | **Cloud Shell** | `135.171.36.90` |
+| azure (root) | **Microsoft Azure (Cloud Shell)** | `135.171.36.90` |
 
 ## คำสั่งที่ใช้
 ```bash
@@ -42,7 +42,7 @@ who
 
 ## ssh มาจากต่างแอป/ระบบ
 
-### 1. [warin](https://warincode.github.io) ทำการ ssh จาก **`Google Cloud (Google Cloud Console)`**
+### 1. [warin](https://warincode.github.io) ทำการ ssh จาก **`Google Cloud (Cloud Shell)`**
 ![ssh1](imgs/lets-collab/ssh1.png)
 
 ### 2. [phantat](https://phantats.github.io) ทำการ ssh จาก **`Git Bash`**
