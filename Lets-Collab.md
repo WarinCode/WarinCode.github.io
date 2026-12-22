@@ -1,6 +1,6 @@
 # Let's Collab
 
-## infrastructure
+## Infrastructure
 
 | Properties | Value  |
 | :--- | :-- |
