@@ -43,16 +43,16 @@ who
 ## ssh มาจากต่างแอป/ระบบ
 
 ### 1. [pannawat](https://pannawat1233.github.io) ทำการ ssh จาก **`Windows PowerShell`** 
-![ssh4](imgs/lets-collab/ssh1.png)
+![ssh1](imgs/lets-collab/ssh1.png)
 
 ### 2. [phantat](https://phantats.github.io) ทำการ ssh จาก **`Git Bash`**
 ![ssh2](imgs/lets-collab/ssh2.png)
 
 ### 3. [warin](https://warincode.github.io) ทำการ ssh จาก **`Docker (รันใน Container ด้วย Image debian:trixie)`**
-![ssh1](imgs/lets-collab/ssh3.png)
+![ssh3](imgs/lets-collab/ssh3.png)
 
 ### 4. [punnaphop](https://thirdbot.github.io) ทำการ ssh จาก **`PuTTY`** 
-![ssh3](imgs/lets-collab/ssh4.png)
+![ssh4](imgs/lets-collab/ssh4.png)
 
 ## user ที่สร้างขึ้นมาเอง
 ![Create User](imgs/lets-collab/create-user.png)
