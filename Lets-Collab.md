@@ -37,6 +37,9 @@ ssh <username>@20.2.221.135
 who
 ```
 
+## user ที่สร้างขึ้นมาเอง
+![Create User](imgs/lets-collab/create-user.png)
+
 ## ssh มาอยู่ร่วมกัน
 ![Who](imgs/lets-collab/who.png)
 
@@ -53,9 +56,6 @@ who
 
 ### 4. [punnaphop](https://thirdbot.github.io) ทำการ ssh จาก **`PuTTY`** 
 ![ssh4](imgs/lets-collab/ssh4.png)
-
-## user ที่สร้างขึ้นมาเอง
-![Create User](imgs/lets-collab/create-user.png)
 
 ## รายชื่อสมาชิกในกลุ่ม Chill Guy
 
