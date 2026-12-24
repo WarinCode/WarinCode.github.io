@@ -18,10 +18,10 @@
 
 |   Username   | App / System |  IP   |
 |    :---:     |   :---:      | :---: |
-| pannawat     | **Windows PowerShell** | `183.89.30.208` |
-| phantat      | **Git Bash** | `27.130.28.58` |
-| warin        | **Docker** | `49.237.13.218` |
-| punnaphop    | **PuTTY** | `223.205.74.232` |
+| pannawat     | **Windows Terminal (Windows PowerShell)** | `158.108.228.70` |
+| phantat      | **Git Bash** | `158.108.229.217` |
+| warin        | **Google Cloud (Cloud Shell)** | `35.187.237.58` |
+| punnaphop    | **PuTTY** | `158.108.229.128` |
 | root         | **Microsoft Azure (Cloud Shell)** | `135.171.36.90` |
 
 ## คำสั่งที่ใช้
@@ -33,7 +33,10 @@ passwd <username>
 # เชื่อมต่อเครื่อง VM ปลายทาง
 ssh <username>@20.2.221.135
 
-# แสดงผู้ใช้งานที่เข้ามาเชื่อมต่อทั้งหมด
+# แสดงชื่อผู้ใช้งานที่ทำการ shell อยู่ในปัจจุบัน
+whoami
+
+# แสดงชื่อผู้ใช้งานที่เข้ามาเชื่อมต่อทั้งหมด
 who
 ```
 
@@ -45,13 +48,13 @@ who
 
 ## ssh มาจากต่างแอป/ระบบ
 
-### 1. [pannawat](https://pannawat1233.github.io) ทำการ ssh จาก **`Windows PowerShell`** 
+### 1. [pannawat](https://pannawat1233.github.io) ทำการ ssh จาก **`Windows Terminal (Windows PowerShell)`** 
 ![ssh1](imgs/lets-collab/ssh1.png)
 
 ### 2. [phantat](https://phantats.github.io) ทำการ ssh จาก **`Git Bash`**
 ![ssh2](imgs/lets-collab/ssh2.png)
 
-### 3. [warin](https://warincode.github.io) ทำการ ssh จาก **`Docker (รันใน Container ด้วย Image debian:trixie)`**
+### 3. [warin](https://warincode.github.io) ทำการ ssh จาก **`Google Cloud (Cloud Shell)`**
 ![ssh3](imgs/lets-collab/ssh3.png)
 
 ### 4. [punnaphop](https://thirdbot.github.io) ทำการ ssh จาก **`PuTTY`** 
