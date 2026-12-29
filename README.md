@@ -43,6 +43,18 @@ _สมาชิกในกลุ่มทุกคน `ssh` เข้ามา
 - วันที่ส่ง: 22/12/2026
 - ลิงก์: [SSH](https://warincode.github.io/Lets-Collab)
 
+### 7. Security Requirements
+_อธิบายความหมายและยกตัวอย่างจาก ASVS มา 2 หัวข้อ_
+
+- วันที่ส่ง: -
+- ลิงก์ [ASVS 10.2.1](https://warincode.github.io/ASVS-10.2.1), [ASVS 16.5.1](https://warincode.github.io/ASVS-16.5.1)
+
+### 8. Misuse Case
+_สร้างไดอะแกรมและอธิบายขั้นตอนการทำงานของ Misuse Case_
+
+- วันที่ส่ง: 29/12/2026
+- ลิงก์: [Misuse Case](https://warincode.github.io/Misuse-Case)
+
 ---
 
 ## งานอื่น ๆ ใน Class เรียน
