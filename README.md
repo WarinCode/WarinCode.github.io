@@ -46,7 +46,7 @@ _สมาชิกในกลุ่มทุกคน `ssh` เข้ามา
 ### 7. Security Requirements
 _สรุปและยกตัวอย่างจาก OWASP ASVS มา 2 หัวข้อ_
 
-- วันที่ส่ง: -
+- วันที่ส่ง: 30/12/2026
 - ลิงก์: [ASVS 4.2.2](https://warincode.github.io/ASVS-4.2.2), [ASVS 16.5.1](https://warincode.github.io/ASVS-16.5.1)
 
 ### 8. Misuse Case
