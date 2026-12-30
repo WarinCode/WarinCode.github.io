@@ -1,10 +1,10 @@
 # Misuse Case 
 
-## 1. มี Actors กับ Use cases
+## Shot 1 มี Actors กับ Use cases
 
 ![Shot 1: Actors and use cases](imgs/misuse-case/shot1.png)
 
-_ภาพนี้แสดงการทำงานปกติของระบบ ยังไม่มีผู้ไม่หวังดี_
+_ภาพ Shot ที่ 1 แสดงการทำงานของระบบแบบปกติ_
 
 **Actors**
 
@@ -16,11 +16,11 @@ _ภาพนี้แสดงการทำงานปกติของร�
 - **Enter username and password**: ผู้ใช้กรอกชื่อผู้ใช้และรหัสผ่าน
 - **User authentication**: ระบบตรวจสอบว่าชื่อผู้ใช้และรหัสผ่านถูกต้องหรือไม่ ถ้าถูกต้องจึงให้เข้าใช้งาน
 
-## 2. เพิ่ม Misactors กับ Misuse cases
+## Shot 2 เพิ่ม Misactors กับ Misuse cases
 
 ![Shot 2: Misactor and misuse cases](imgs/misuse-case/shot2.png)
 
-_ภาพนี้เพิ่มผู้ไม่หวังดีและวิธีที่ใช้โจมตีระบบ เพื่อดูว่า Use case ปกติถูกนำไปใช้ในทางที่ผิดได้อย่างไร_
+_ภาพ Shot ที่ 2 เพิ่ม Misactor และวิธีที่ใช้โจมตีระบบ เพื่อดูว่า Use case ปกติถูกนำไปใช้ในทางที่ผิดได้อย่างไร_
 
 **Misactor**
 
@@ -32,11 +32,11 @@ _ภาพนี้เพิ่มผู้ไม่หวังดีและ�
 - **Harvest (guess) valid user accounts**: เดาว่ามีชื่อผู้ใช้ใดอยู่ในระบบจริง โดยสังเกตจากข้อความ error เช่น ถ้าระบบตอบว่า "รหัสผ่านผิด" แปลว่าชื่อผู้ใช้นั้นมีอยู่จริง
 - **Dictionary attacks**: ลองรหัสผ่านจากรายการคำที่คนนิยมใช้ เช่น `123456` หรือ `password` ซึ่งเร็วกว่าการลองทุกแบบ
 
-## 3. เพิ่ม Security use cases (ที่รับมือ Misuse cases)
+## Shot 3 เพิ่ม Security use cases
 
 ![Shot 3: Security use cases](imgs/misuse-case/shot3.png)
 
-_ภาพนี้เพิ่มสิ่งที่ระบบต้องทำเพื่อรับมือกับ Misuse cases ใน shot ที่ 2 โดยมี **Application / Server** เป็นผู้ทำงานทั้งหมด_
+_ภาพ Shot ที่ 3 เพิ่มสิ่งที่ระบบต้องทำเพื่อรับมือกับ Misuse cases จากใน shot ที่ 2 โดยมี **Application / Server** เป็นผู้ทำงานทั้งหมด_
 
 **Security use cases**
 
@@ -55,4 +55,4 @@ _ภาพนี้เพิ่มสิ่งที่ระบบต้อง�
 
 ## แหล่งอ้างอิง
 
-- Misuse case ต้นแบบ: [Figure 2: Misuse Case representation of spoofing attack (Source: Testing Guide)](https://www.researchgate.net/figure/Figure-2-Misuse-Case-representation-of-spoofing-attack-Source-Testing-Guide_fig2_292996956)
+- Misuse case ต้นฉบับ: [Figure 2: Misuse Case representation of spoofing attack (Source: Testing Guide)](https://www.researchgate.net/figure/Figure-2-Misuse-Case-representation-of-spoofing-attack-Source-Testing-Guide_fig2_292996956)
