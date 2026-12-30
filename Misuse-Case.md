@@ -55,4 +55,4 @@ _ภาพ Shot ที่ 3 เพิ่มสิ่งที่ระบบต�
 
 ## แหล่งอ้างอิง
 
-- Misuse case ต้นฉบับ: [Figure 2: Misuse Case representation of spoofing attack (Source: Testing Guide)](https://www.researchgate.net/figure/Figure-2-Misuse-Case-representation-of-spoofing-attack-Source-Testing-Guide_fig2_292996956)
+- Misuse Case ต้นฉบับ: [Figure 2: Misuse Case representation of spoofing attack (Source: Testing Guide)](https://www.researchgate.net/figure/Figure-2-Misuse-Case-representation-of-spoofing-attack-Source-Testing-Guide_fig2_292996956)
