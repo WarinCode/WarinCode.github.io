@@ -61,4 +61,4 @@ _สร้างไดอะแกรมและอธิบายขั้น�
 ### Hour of Code
 _ให้ AI ช่วยเขียนโค้ดการเข้ารหัสและถอดรหัสแบบ Symmetric และ Asymmetric_
 
-- ลิงก์: [Encryption & Decryption](https://github.com/WarinCode/WarinCode.github.io/tree/main/hour-of-code)
+- ลิงก์: [Encryption & Decryption](https://github.com/WarinCode/WarinCode.github.io/tree/main/others/hour-of-code)
