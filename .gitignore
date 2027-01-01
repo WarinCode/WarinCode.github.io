@@ -4,5 +4,6 @@ out.txt
 *.sig
 *.enc
 env
-.claude
+.claude/*
+!.claude/skills/
 temp
